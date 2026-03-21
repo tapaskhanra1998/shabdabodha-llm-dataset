@@ -26,4 +26,18 @@ The dataset contains the following columns:
 
 ## Citation
 
-If you use this resource, please cite the corresponding paper.
+If you use this resource, please cite the corresponding paper: Khanra, T., Salopanthula, R. S., & Kulkarni, M. (2026).
+
+Create `CITATION.cff`:
+
+```yaml
+cff-version: 1.2.0
+title: SHABDABODHA-LLM Dataset
+authors:
+  - family-names: Khanra
+    given-names: Tapas
+  - family-names: Salopanthula
+    given-names: Radhe Shyam
+  - family-names: Kulkarni
+    given-names: Malhar
+date-released: 2026
