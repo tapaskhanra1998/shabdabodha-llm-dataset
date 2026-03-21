@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "SHABDABODHA-LLM Dataset"
+message: "If you use this dataset, please cite the associated paper."
+type: dataset
+authors:
+  - family-names: Khanra
+    given-names: Tapas
+  - family-names: Salopanthula
+    given-names: Radhe Shyam
+  - family-names: Kulkarni
+    given-names: Malhar
+year: 2026
+version: 1.0
